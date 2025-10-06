@@ -108,6 +108,7 @@ header nav a:hover,
 header .current a {
   background-color: #e8491d;
   color: white;
+  text-decoration: underline;
 }
 
 /* Showcase */
